@@ -82,10 +82,6 @@ export default function TabTwoScreen() {
           <ThemedText style={styles.centerText} themeColor="textSecondary">
             For Major Project 2 I encoded a page in a copy of the King James Bible from around 1889 into a TEI XML file. I paid extra attention to the details of the stains and made sure to properly format the table of contents.
           </ThemedText>
-          <br/>
-          <ThemedText style={styles.centerText} themeColor="textSecondary">
-            (TODO) - 300 word explaination of how my tei and the object and showcased via this pages design
-          </ThemedText>
         </ThemedView>
 
         <ThemedView style={styles.sectionsWrapper}>
