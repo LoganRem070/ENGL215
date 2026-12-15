@@ -17,6 +17,8 @@
             </editionStmt>
             <extent>
                 Page 6, 240 words outside the tables, 210 words in the tables, 450 total words
+                Page 7, ~311 words
+                Total: 761 words
             </extent>
             <publicationStmt>
                 <publisher>Oxford (UP)</publisher>
@@ -39,11 +41,12 @@
         <encodingDesc>
             <projectDesc>
                 <p>Text encoded as part of Major Project 2 for RIT's ENGL-215 in Fall of 2026</p>
+                <p>Revised and Expanded for Major Project 4 for RIT's ENGL-215 in Fall of 2026</p>
             </projectDesc>
         </encodingDesc>
         <profileDesc>
             <creation>
-                <date>October 2026</date>
+                <date>October 2026 - December 2026</date>
             </creation>
             <langUsage>
                 <language ident="en-GB" usage="100">British English</language>
@@ -369,6 +372,98 @@
                         <cell role="data"><damage agent="smudge">9</damage>86</cell>
                         <cell role="data">22</cell>
                     </row>
+                </table>
+            </div>
+
+            <!-- PAGE 7 -->
+            <pb n="7" xml:id="p7"/>
+
+            <div type="section" xml:id="additional-matter-header">
+                <head rend="align(center)">ADDITIONAL MATTER.</head>
+                <br/>
+            </div>
+
+            <div type="section" xml:id="students-helper">
+                <head rend="align(center)">I. THE BIBLE STUDENTS' HELPER.</head>
+                <lb/>
+                <table cols="2">
+                    <col>
+                        <cell role="data">1. NOTES ON THE OLD TESTAMENT :-</cell>
+                        <cell role="data">i. Title of the Bible.</cell>
+                        <cell role="data">ii. Hebrew Divisions of the Bible :-</cell>
+                        <cell role="data">(a) The Law.</cell>
+                        <cell role="data">(b) The Prophets.</cell>
+                        <cell role="data">(c) The Scriptures.</cell>
+                        <cell role="data">iii. Division of the English Bible :-</cell>
+                        <cell role="data">(a) The Pentateuch.</cell>
+                        <cell role="data">(b) The Historical Books.</cell>
+                        <cell role="data">(c) The Poetical and Didactic Books.</cell>
+                        <cell role="data">(d) The Prophetic Books.</cell>
+                        <cell role="data">Analysis and Summary of each.</cell>
+                        <cell role="data">2. SUMMARY OF THE INTERVAL BETWEEN THE OLD AND NEW <damage agent="stain">TE</damage>STAMENTS.</cell>
+                        <cell role="data">3. FAMILY OF THE HEROS.</cell>
+                        <cell role="data">4. JEWISH SECTS, PARTIES, &c.</cell>
+                        <cell role="data">5. CHRONOLOGY OF THE OLD TESTAMENT.</cell>
+                        <cell role="data">6. CHRONOLOGY OF ACTS & EPISTLES.</cell>
+                        <cell role="data">7. HISTORICAL SUMMARY.</cell>
+                        <cell role="data">8. MIRACLES & PARABLES OF THE OLD TESTAMENT.</cell>
+                        <cell role="data">9. MIRACLES & PARABLES OF OUR LORD.</cell>
+                        <cell role="data">10. NAMES, TITLES, AND OFFICES OF CHRIST.</cell>
+                        <cell role="data">11. PROPHECIES RELATING TO CHRIST.</cell>
+                        <cell role="data">12. SPECIAL PRAYERS.</cell>
+                    </col>
+                    <col>
+                        <cell role="data">13. NOTES ON THE NEW TESTAMENT :-</cell>
+                        <cell role="data">i. Early Copies</cell>
+                        <cell role="data">ii. Divisions of the New Testa-<lb/>ment :-</cell>
+                        <cell role="data">(a) Constitutional and Historical.</cell>
+                        <cell role="data">(b) Didactic.</cell>
+                        <cell role="data">(c) Prophetic.</cell>
+                        <cell role="data">Analysis and Summary of each.</cell>
+                        <cell role="data">14. HARMONY OF THE GOSPELS.</cell>
+                        <cell role="data">15. PAULS MISSIONARY JOURNEYS.</cell>
+                        <cell role="data">16.<tab/>.,<tab/>VOYAGE TO ROME.</cell>
+                        <cell role="data">17. GEOGRAPHY AND TOPOGRAPHY OF PALESTINE.</cell>
+                        <cell role="data">18. MOUTAINS OF SCRIPTURE.</cell>
+                        <cell role="data">19. RIVERS AND LAKES OF SCRIPTURE.</cell>
+                        <cell role="data">20. ETHNOLOGY OF BIBLE LANDS.</cell>
+                        <cell role="data">21. ANIMALS NAMED IN THE BIBLE.</cell>
+                        <cell role="data">22. TREES, PLANTS, FLOWERS, &c., OF THE BIBLE</cell>
+                        <cell role="data">23. GEOLOGY OF BIBLE LANDS.</cell>
+                        <cell role="data">24. MUSIC AND MUSICAL INSTRUMENTS.</cell>
+                        <cell role="data">25. WEIGHTS AND MEASURES.</cell>
+                        <cell role="data">26. THE <damage agent="stain">J</damage>EWISH YEAR.</cell>
+                        <cell role="data">27. WORDS OBSOLETE OR AMBIGUOUS.</cell>
+                        <cell role="data">28. WORDS USED SYMBOLICALLY.</cell>
+                    </col>
+                </table>
+            </div>
+
+            <head rend="align(center)">II. AN INDEX TO THE HOLY BIBLE.</head>
+            <lb/>
+            <head rend="align(center)">III. THE NEW OXFORD CONCORDANCE.</head>
+            <lb/>
+            <head rend="align(center)">IV. DICTIONARY OF SCRIPTURE PROPER NAMES, WITH THEIR PRONUNCIATION AND MEANINGS.</head>
+            <lb/>
+            <div type="section" xml:id="scripture-atlas">
+                <head rend="align(center)">V. SCRIPTURE ATLAS (INDEXED).</head>
+                <table cols="2">
+                    <col>
+                        <cell role="data">1.-THE NATIONS OF THE ANCIENT WORLD.</cell>
+                        <cell role="data">2.-ARMENIA, ASSYRIA, BABYLONIA, SY-<lb/>RIA, &c., IN THE PATRIARCHAL AGES.</cell>
+                        <cell role="data">3.-CANAAN IN THE PATRIARCHAL AGES.</cell>
+                        <cell role="data">4.-EGYPT AND THE SINAI PENIN-<lb/>SULA, illustrating the journeys of the Israelites to the Promised Land.</cell>
+                        <cell role="data">5.-CANAAN AS DIVIDED AMONG THE TRIBES.</cell>
+                    </col>
+                    <col>
+                        <cell role="data">6.-DOMINIONS OF DAVID AND SOLOMON.</cell>
+                        <cell role="data">7.-THE KINGDOMS OF JUDAH AND IS-<lb/>RAEL.</cell>
+                        <cell role="data">8.-ASSYRIA AND THE ADJACENT LANDS, illustrating the Captivities.</cell>
+                        <cell role="data">9.-JERUSALEM AND ITS ENVIRONS.</cell>
+                        <cell role="data">10.-PALESTINE IN THE TIME OF OUR SAVIOUR.</cell>
+                        <cell role="data">11.-THE ROMAN EMPIRE IN THE APOS-</lb>TOLIC AGE.</cell>
+                        <cell role="data">12.-MAP ILLUSTRATING THE TRAVELS OF ST.PAUL.</cell>
+                    </col>
                 </table>
             </div>
 

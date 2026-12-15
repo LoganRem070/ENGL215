@@ -95,6 +95,11 @@ export default function TabTwoScreen() {
               contentFit="contain"
               style={styles.pageImage}
             />
+            <Image
+              source={require('@/assets/images/bible-page-7.jpg')}
+              contentFit="contain"
+              style={styles.pageImage}
+            />
           </ThemedView>
           <ThemedView type="backgroundElement" style={styles.codeContainer}>
             <ScrollView horizontal showsHorizontalScrollIndicator>
@@ -157,14 +162,15 @@ const styles = StyleSheet.create({
   },
   pageContainer: {
     flex: 1,
-    aspectRatio: 2252 / 4000,
+    flexDirection: 'column',
     alignSelf: 'flex-start',
+    gap: Spacing.three,
     borderRadius: Spacing.three,
     overflow: 'hidden',
   },
   pageImage: {
     width: '100%',
-    height: '100%',
+    aspectRatio: 2252 / 4000,
   },
   codeContainer: {
     flex: 1,
